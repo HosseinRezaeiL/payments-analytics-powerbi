@@ -11,6 +11,8 @@ Full-dataset column profiling was used to verify every table (row counts, distin
 | dim_security_user_region | Headers not promoted | Used first row as headers | 2 |
 | dim_sd254_cards | Card number and CVV look sensitive | Removed | 2 |
 | dim_sd254_users | Address-style columns not needed | Removed | 2 |
+| fact_DeclineReason | derived columns, the refund assumption | made new query refenced from fact_transactions | 3 |
+| fact_FX | derived columns | changed columns format and removed blank rows | 3 |
 
 ## Verification
 | Check | Result |
